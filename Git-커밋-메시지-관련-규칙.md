@@ -1,15 +1,14 @@
 
 1. 기본적으로는 References [1]의 내용을 기준으로 한다. 
 
-2. 달리 명시하지 않는 한 기본적으로는 [[Udacity Git Commit Message Style Guide](https://udacity.github.io/git-styleguide/)](https://udacity.github.io/git-styleguide/) 를 기준으로 한다.
+2. 달리 명시하지 않는 한 기본적으로는 [Udacity Git Commit Message Style Guide](https://udacity.github.io/git-styleguide/) 를 기준으로 한다.
 
 3. 커밋 메시지 타입은 다음과 같이 정한다.
 
 type | 설명 | 비고
 -- | -- | --
 feat | 새 기능 또는 기존 기능 수정 | “새 기능”과 “기존 기능 수정” 두 가지 의미를 모두 함유하므로 되도록 커밋 subject 또는 body에 새 기능인지 기존 기능 수정인지를 명시하도록 한다.
-fix | 버그 또는 에러 수정 | main 브랜치에서 발견한 버그건, feature 브랜치에서 발견한 버그건 모두 이 타입을 사용한다.
-”기존 기능 수정”, “문서 수정”, “코드 리팩토링” 등을 이 타입과 혼동하지 않도록 한다. |   |  
+fix | 버그 또는 에러 수정 | main 브랜치에서 발견한 버그건, feature 브랜치에서 발견한 버그건 모두 이 타입을 사용한다.   ”기존 기능 수정”, “문서 수정”, “코드 리팩토링” 등을 이 타입과 혼동하지 않도록 한다. |   |  
 docs | 문서 작성 및 수정, 삭제 등의 문서 관련 작업은 모두 이 타입으로 설정한다. 여기서는 자바 언어를 기반으로 하므로, javadoc 또는 주석을 대상으로 한다. | -
 style | 포맷팅, 줄 바꿈 등 코드의 작성 스타일을 변경하고자 할 때 사용. | refactor와 혼동하지 않도록 한다.
 refactor | 기존 코드를 기능 변화 없이 유지보수, 코드 개선 등의 목적을 위해 코드 구조를 변경하는 경우. 성능 향상도 여기에 해당한다. |  
