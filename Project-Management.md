@@ -4,6 +4,7 @@
       - “Todo” : 해결해야하는 이슈이지만 아직 진행을 시작하지 않은 경우.  
       - “In Progress” : 현재 해결 진행 중인 이슈.  
       - “Done” : Closed된 이슈. 여기서의 이슈는 해결되어 닫힌 이슈 및 모종의 이유로 해결할 수 없어 닫힌 이슈 모두를 포함한다.  
+
 2. Github Issues와 Github Projects가 서로 연동되어서 Issue의 변동 사항이 자동으로 Github Projects에도 반영하도록 한다. 즉 Github Projects는 오로지 Github Issues를 기반으로 운영한다.
 
 
