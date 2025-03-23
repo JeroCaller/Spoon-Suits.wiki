@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="https://github.com/JeroCaller/Spoon-Suits/blob/main/docs-resources/spoon-suits-icon.png" width="40%" />
+</div>
+
 # Spoon Suits Wiki
 
 Simple Utils for Springboot   
