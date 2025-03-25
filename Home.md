@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com/JeroCaller/Spoon-Suits/blob/main/docs-resources/spoon-suits-icon.png" width="40%" />
+  <img src="https://github.com/JeroCaller/Spoon-Suits/blob/main/docs-resources/spoon-suits-icon.png" width="50%" />
 </div>
 
 # Spoon Suits Wiki
