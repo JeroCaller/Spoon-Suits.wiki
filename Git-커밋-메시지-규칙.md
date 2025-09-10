@@ -13,7 +13,8 @@ docs | 문서 작성 및 수정, 삭제 등의 문서 관련 작업은 모두 �
 style | 포맷팅, 줄 바꿈 등 코드의 작성 스타일을 변경하고자 할 때 사용. | refactor와 혼동하지 않도록 한다. | patch |
 refactor | 기존 코드를 기능 변화 없이 유지보수, 코드 개선 등의 목적을 위해 코드 구조를 변경하는 경우. 성능 향상도 여기에 해당한다. | 특정 기능 삭제를 위해 소스 코드의 일부만 지우거나 아예 파일 또는 패키지를 삭제하는 경우도 여기에 포함시킨다. | patch |
 test | 테스트 관련 작업. 테스트 코드 작성, 수정, 리팩토링도 모두 이 타입을 거친다. | 테스트 코드에서의 리팩토링은 refactor 타입이 아닌 test 타입으로 정한다. | patch |
-chore | 배포, 빌드, 설정(Configure) 등의 프로젝트 외 작업 시 | - | none |
+chore | 배포, 빌드, 설정(Configure) 등의 프로젝트 외 작업 시 | - | ~none~ patch |
+readme | README.md 파일 내용 추가 및 수정, 삭제 시 | README.md 파일 내용 수정 작업이 많을 것 같아 버전 번호에 과도한 영향을 끼치지 않도록 하기 위함. | none |
 
 
   3-1. (2025-04-21 추가)  [mathieudutour/github-tag-action](https://github.com/mathieudutour/github-tag-action)를 이용하여 라이브러리 배포 시 자동으로 새 버전으로 release 되도록 설정하였다. 이로 인해 새 버전 번호 부여 규칙도 해당 action에 명시된 규칙을 따른다. 커밋 타입에 따라 어떤 버전 번호(major, minor, patch 중)가 자동으로 증가하는지는 위 표의 "versioning" 열 참고.
